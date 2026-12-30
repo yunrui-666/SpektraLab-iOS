@@ -55,7 +55,7 @@ jobs:
     # Fork build for iOS 26: uses the standard macOS 26 image with Xcode 26.x
     # (iOS 26 SDK) so the deployment target is 26.0 and the IPA installs on
     # iOS 26 devices.
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 45
     # The rolling release at the end of the job is written with the workflow's
     # own token, and `contents: write` is what lets it create one; a
